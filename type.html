@@ -6,6 +6,7 @@
     <title>Type</title>
 </head>
 <body>
+    <form>
     <input type="button" ><br><br>
     <input type="checkbox" ><br><br>
     <input type="color"><br><br>
@@ -30,9 +31,32 @@
     <input type="email" placeholder="enter your email" id="email" name="email" required style="background-color: rgba(212, 32, 32, 0.238);"><br>
 
     <label for="pass">password</label><br>
-    <input type="password" placeholder="enter your password" id="pass" name="password" style="background-color: rgba(212, 32, 32, 0.238);">
+    <input type="password" placeholder="enter your password" id="pass" name="password" minlength="12" style="background-color: rgba(212, 32, 32, 0.238);">
     <br>
     <input type="submit" value="login" style="background-color: rgba(212, 32, 32, 0.238);">
+    </form>
+
+
+    <br><br><br>
+    <form>
+        <fieldset>
+            <legend>Form</legend>
+        <label for="name">Name</label><br>
+        <input type="text" placeholder="enrer your name" id="name" name="name"><br>
+        <label for="pass" >password</label><br>
+        <input type="password" placeholder="enter your password" id="pass" minlength="10" name="password"><br>
+         <label for="email">Email</label><br>
+         <input type="email" placeholder="enter your email" id="email" name="email" required><br>
+         <input type="submit" value="submit" >
+         <input type="reset" ><br>
+         <label for="gender">Select gender</label><br>
+         <select>
+            <option>male</option>
+            <option>female</option>
+            <option>gay</option>
+         </select>
+         <textarea placeholder="feedback"></textarea>
+         </fieldset>
     </form>
 
     
