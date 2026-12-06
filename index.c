@@ -1,6 +1,6 @@
 #include<stdio.h>
 int main(){
-    int a=5*2/2;
-printf("%d",a);
+    printf("%d \n", 4<=4);
+    printf("%d \n", !(4<3 || 5<3));
 return 0;
 }

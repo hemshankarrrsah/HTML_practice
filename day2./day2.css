@@ -5,3 +5,8 @@ a{
     height: fit-content;
 
 }
+img{
+    height: 300px;
+    position: relative;
+    left: 500px;
+}

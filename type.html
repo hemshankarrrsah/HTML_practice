@@ -68,7 +68,7 @@
         <input type="radio" name="gender" value="Female">Female
         <input type="radio" name="gender" value="Gay">Gay
         <br>
-        <input type="submit" value="Register">
+       
 
 
         <br><br>
@@ -79,7 +79,7 @@
         <input type="checkbox" name="subject" value="opt math">Opt math
          <input type="checkbox" name="subject" value="Account">Account
          <br>
-         <input type="submit" value="Register">
+         
 
          <br><br>
          <label>Faculty</label><br>
@@ -91,11 +91,45 @@
 
 
          
-         <input type="submit" value="Register">
+       
+         <!--hidden input-->
+         <input value="1633786" name="userid" hidden> 
+         <br>
+         <label>description</label><br>
+         <textarea placeholder="feedback " rows="5" cols="20" name="feedback"></textarea><br><br>
+         <input type="file" ><br>
+         <label>Age selector</label><br>
+         <input id="age-slider" type="range" min="10" max="100" name="age" value="40">
+         <output id="age-slider-out">40</output>
+
+           <br><br><input type="submit" value="Register">
 
          
     </form>
+    <script>
+        let ageslider = document.getElementById("age-slider")
+        console.log(ageslider)
+        let agesliderOut =document.getElementById("age-slider-out")
+        ageslider.addEventListener("input",()=>{
+            agesliderOut.textContent=ageslider.value
 
+        })
+    </script>
+
+
+<!--multimedia example -->
+<h1>All multimedia</h1>
+<audio controls>
+    <source type="audio/mpeg" src="/audio.mp3">
+
+</audio>
+<br>
+
+<!--video multimedia-->
+<video  width="500px" controls>
+<source type="video/mp4" src="video.mp4" >
+Your browser does not support the video tag.
+</video>
 
     
 </body>
