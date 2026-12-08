@@ -39,3 +39,30 @@
     width: 50px;
     background-color: hsl(120,100%,50%);
 }
+/*gradient*/
+/*to top , to bottom ,45*/
+.box6{
+    height: 50px;
+    width: 50px;
+    background-image: linear-gradient(to bottom,red,yellow,green);
+}
+
+.box7{
+    height: 50px;
+    width: 50px;
+    background-image: linear-gradient(to bottom,red 50%,yellow,green);
+}
+.box8{
+    height: 100px;
+    width: 100px;
+    background-image: radial-gradient(blue,purple,teal);
+}
+
+.box9{
+    height: 100px;
+    width: 100px;
+    background-image: conic-gradient(blue,purple,teal,yellow,white,green,black,skyblue,beige);
+}
+
+
+
